@@ -32,5 +32,14 @@ public class SpringJdbcApplication implements ApplicationRunner {
         //find member
         var member = memberRepository.findById(1L);
         log.info("{}", member);
+
+//        var member2 = memberRepository.findByNameContaining("윤");
+//        log.info("{}", member2);
+
+        var memberTeenAge = memberRepository.findTeenAge();
+        log.info("{}", memberTeenAge);
+
+        var memberAgeRange = memberRepository.findByAgeRange(9, 30);
+        log.info("{}", memberAgeRange);
     }
 }
