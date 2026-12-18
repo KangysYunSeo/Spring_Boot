@@ -9,5 +9,4 @@ public class Demolombok1Application {
     public static void main(String[] args) {
         SpringApplication.run(Demolombok1Application.class, args);
     }
-
 }

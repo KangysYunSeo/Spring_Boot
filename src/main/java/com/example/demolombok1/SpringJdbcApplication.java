@@ -16,13 +16,21 @@ public class SpringJdbcApplication implements ApplicationRunner {
     @Override
     public void run(ApplicationArguments args) throws Exception{
         //create
-        Member member = Member.builder()
-                .name("Bryne")
-                .email("Blank5@gmail.com").age(20).build();
-        memberRepository.save(member);
+//        Member member = Member.builder()
+//                .name("Bryne")
+//                .email("Blank5@gmail.com").age(20).build();
+//        memberRepository.save(member);
 
         //update
-        member.setAge(21);
-        memberRepository.save(member);
+//        member.setAge(21);
+//        memberRepository.save(member);
+
+        //find all members
+        var members = memberRepository.findAll();
+        log.info("{}", members);
+
+        //find member
+        var member = memberRepository.findById(1L);
+        log.info("{}", member);
     }
 }
